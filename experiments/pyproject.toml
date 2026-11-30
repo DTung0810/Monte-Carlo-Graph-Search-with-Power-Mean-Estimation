@@ -2,7 +2,7 @@
 name = "mcts-forest"
 version = "0.1.0"
 description = "Add your description here"
-readme = "README.md"
+readme = "BENCHMARKS.md"
 requires-python = ">=3.12"
 dependencies = [
     "gymnasium[classic-control,other,toy-text]>=1.2.3",
